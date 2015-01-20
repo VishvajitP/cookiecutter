@@ -45,3 +45,5 @@ htmlcov/
 
 # Local env
 .envs
+config.bat
+node_modules
