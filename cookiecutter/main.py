@@ -12,6 +12,9 @@ library rather than a script.
 """
 
 from __future__ import unicode_literals
+import utils.http_session
+import utils.transport
+import utils.session
 import logging
 import os
 
